@@ -1,0 +1,3 @@
+[submodule "official_repos"]
+	path = official_repos
+	url = git@github.com:alura-cursos/3177-chatgpt-programacao.git
